@@ -10,7 +10,17 @@ export default function Gallery({ files }) {
   const count = files.length;
   const index = ((position % count) + count) % count;
   const url = (f) => "/certificates/" + encodeURIComponent(f);
-  const title = (f) => f.replace(/\.[^.]+$/, "").replaceAll("_", " ");
+  const titles = {
+    "4SO22CS021_Certificate.pdf": "Certificate of Completion",
+    "Certificate GenAI academy.pdf": "Generative AI Academy Certificate",
+    "Salesforce developer.jpg":
+      "Salesforce Developer with Agentblazer Champion Program",
+    "Screenshot 2026-12-20 170305.png":
+      "Foundational C# with Microsoft Developer Certification",
+    "VcgCNi-rust-VQz9c3 (1).pdf": "Rust Programming Certificate",
+  };
+  const title = (f) =>
+    titles[f] || f.replace(/\.[^.]+$/, "").replaceAll("_", " ");
   const file = files[index];
   const pdf = (f) => /\.pdf$/i.test(f);
   useEffect(
