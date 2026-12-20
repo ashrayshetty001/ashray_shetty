@@ -1,0 +1,109 @@
+{
+  "counts": [
+    107,
+    79,
+    8
+  ],
+  "date": "2026-12-20",
+  "LeetCode": {
+    "solved": 169,
+    "counts": [
+      95,
+      66,
+      8
+    ],
+    "summary": "169 solved",
+    "badges": [
+      "50 Days Badge 2026",
+      "50 Days Badge 2025"
+    ],
+    "streak": 71,
+    "activeDays": 107,
+    "date": "2026-12-20"
+  },
+  "CodeChef": {
+    "solved": 4,
+    "rating": null,
+    "summary": "4 solved",
+    "badges": [],
+    "date": "2026-12-20"
+  },
+  "HackerRank": {
+    "solved": 0,
+    "submissions": 2,
+    "badges": [],
+    "summary": "2 submissions",
+    "date": "2026-12-20"
+  },
+  "GeeksforGeeks": {
+    "solved": 25,
+    "counts": [
+      12,
+      13,
+      0
+    ],
+    "score": 78,
+    "summary": "25 solved · 78 score",
+    "date": "2026-12-20"
+  },
+  "calendar": {
+    "2026-06-23": 1,
+    "2026-06-29": 2,
+    "2026-07-01": 1,
+    "2026-10-06": 2,
+    "2026-10-07": 2,
+    "2026-11-13": 2,
+    "2026-11-16": 2,
+    "2026-11-24": 2,
+    "2026-12-07": 2,
+    "2026-12-08": 2,
+    "2026-12-09": 2
+  },
+  "totalSubmissions": 206,
+  "activeDays": 119,
+  "maxStreak": 71,
+  "currentStreak": 0,
+  "topics": [
+    {
+      "name": "Array",
+      "count": 59
+    },
+    {
+      "name": "Database",
+      "count": 41
+    },
+    {
+      "name": "String",
+      "count": 32
+    },
+    {
+      "name": "Two Pointers",
+      "count": 23
+    },
+    {
+      "name": "Hash Table",
+      "count": 21
+    },
+    {
+      "name": "Stack",
+      "count": 15
+    },
+    {
+      "name": "Linked List",
+      "count": 14
+    },
+    {
+      "name": "Sliding Window",
+      "count": 14
+    },
+    {
+      "name": "Tree",
+      "count": 13
+    },
+    {
+      "name": "Binary Tree",
+      "count": 13
+    }
+  ],
+  "totalSolved": 198
+}
