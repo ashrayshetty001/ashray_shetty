@@ -1,40 +1,42 @@
 # Ashray Shetty — Portfolio
 
-Personal portfolio built with **Next.js (App Router, static export)**, featuring an interactive WebGL2 chrome orbit sculpture, certificate gallery, and a multi-platform competitive programming dashboard.
+Welcome to my personal portfolio. It brings together my projects, experience, certificates, contact details, and coding activity across several platforms.
 
-## Local Development
+## Visit the portfolio
 
-Use Node.js 20+:
+[ashrayshetty.vercel.app](https://ashrayshetty.vercel.app)
+
+## What's inside
+
+- Selected projects and work experience
+- Certificate gallery
+- Coding profiles and competitive programming statistics
+- Contact and social profile links
+
+## Run locally
+
+You'll need Node.js 20 or newer. From the project folder, run:
 
 ```bash
 npm install
-npm run stats   # Fetches latest coding stats into app/stats.json
-npm run dev     # Starts local dev server
+npm run dev
 ```
 
-To build the static export (`out/`):
+Then open the local address shown in your terminal. To create a production build, run:
 
 ```bash
-npm run build   # Runs prebuild (node refresh.mjs) + next build
+npm run build
 ```
 
-## Coding Profiles & Auto-Refresh
+## Coding statistics
 
-`refresh.mjs` fetches public stats from:
-- **LeetCode** (`Ashray_shetty`) — Easy/Medium/Hard counts, badges, active days, streak, submission calendar, and top DSA topics
-- **GeeksforGeeks** (`ashrayshetty`) — total solved, coding score, difficulty breakdown, and submission dates
-- **CodeChef** (`ashray_shetty`) — total problems solved and rating
-- **HackerRank** (`ashrayshetty306`) — badges and submission history
+The project includes public coding activity from LeetCode, GeeksforGeeks, CodeChef, and HackerRank. To refresh the stats locally, run:
 
-A GitHub Actions workflow (`.github/workflows/refresh-stats.yml`) runs daily at **00:00 UTC (05:30 AM IST)** and commits any updates to `app/stats.json`, automatically triggering a fresh Vercel deployment. You can also trigger it manually from the **Actions** tab.
+```bash
+npm run stats
+```
 
-## Hosting on Vercel
+## Updating portfolio content
 
-1. Connect this GitHub repository to **Vercel**.
-2. Keep the default **Build Command** (`npm run build`).
-3. Because `next.config.mjs` uses `output: "export"`, set **Output Directory** to `out` (or leave Vercel's Next.js preset if auto-detected).
-
-## Certificates & Content
-
-- Edit `app/data.js` for projects, work experience, profile URLs, and contact info.
-- Place JPG, PNG, WebP, AVIF, or PDF certificates in `public/certificates/`.
+- Update projects, experience, profile links, and contact details in `app/data.js`.
+- Add certificate files to `public/certificates/`.
