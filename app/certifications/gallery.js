@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, Maximize2, X, FileText } from "lucide-react";
+import { ArrowLeft, ArrowRight, Maximize2, X } from "lucide-react";
 export default function Gallery({ files }) {
   const [position, setIndex] = useState(0),
     [paused, setPaused] = useState(true),
@@ -84,7 +84,16 @@ export default function Gallery({ files }) {
                 dialog.current.showModal();
               }}
             >
-              {pdf(f) ? <FileText size={80} /> : <img src={url(f)} alt="" />}
+              {pdf(f) ? (
+                <iframe
+                  title={title(f)}
+                  src={`${url(f)}#toolbar=0&navpanes=0&scrollbar=0`}
+                  tabIndex="-1"
+                  aria-hidden="true"
+                />
+              ) : (
+                <img src={url(f)} alt={title(f)} />
+              )}
               {offset === 0 && <Maximize2 />}
             </button>
           );
