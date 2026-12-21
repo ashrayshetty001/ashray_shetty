@@ -4,7 +4,7 @@
     79,
     8
   ],
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "LeetCode": {
     "solved": 169,
     "counts": [
@@ -18,22 +18,22 @@
       "50 Days Badge 2025"
     ],
     "streak": 71,
-    "activeDays": 107,
-    "date": "2026-12-20"
+    "activeDays": 106,
+    "date": "2026-12-21"
   },
   "CodeChef": {
     "solved": 4,
     "rating": null,
     "summary": "4 solved",
     "badges": [],
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "HackerRank": {
     "solved": 0,
     "submissions": 2,
     "badges": [],
     "summary": "2 submissions",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "GeeksforGeeks": {
     "solved": 25,
@@ -44,7 +44,7 @@
     ],
     "score": 78,
     "summary": "25 solved · 78 score",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "calendar": {
     "2026-06-23": 1,
@@ -59,8 +59,8 @@
     "2026-12-08": 2,
     "2026-12-09": 2
   },
-  "totalSubmissions": 206,
-  "activeDays": 119,
+  "totalSubmissions": 203,
+  "activeDays": 118,
   "maxStreak": 71,
   "currentStreak": 0,
   "topics": [
